@@ -14,7 +14,7 @@ tests y deploy. Estudiante de Licenciatura en Ciencias Informáticas (FP-UNA).
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| **Turnero** *(privado)* · [demo](https://demo.turneropy.duckdns.org/b/demo) | SaaS de reservas para barberías y salones, en operación con un cliente real: reserva pública con branding por local, multi-barbero con horarios y bloqueos, panel con QR, PWA y deploy multi-instancia | Fastify · Vue 3 · SQLite · Vitest · systemd |
+| **Turnero** *(privado)* · [demo](https://demo.turneropy.duckdns.org/) | SaaS de reservas para barberías y salones, en operación con un cliente real: reserva pública con branding por local, multi-barbero con horarios y bloqueos, panel con QR, PWA y deploy multi-instancia | Fastify · Vue 3 · SQLite · Vitest · systemd |
 | [**BountyRadar**](https://github.com/oliverorue/BountyRadar) | Radar de bounties de GitHub y Superteam con scoring por IA, sincronización cada 30 minutos y alertas a Telegram y Discord | TypeScript · Fastify · Prisma · Vue 3 · Docker |
 | [**Phoenix**](https://github.com/oliverorue/phoenix) | Radar de Binance Futures en tiempo real: order book imbalance, volume delta, funding extremo y cascadas de liquidación, con sizing por Kelly y motor de riesgo | Python · Streamlit · Docker |
 | [**Sistema GVP**](https://github.com/oliverorue/Sistema-GVP) | Punto de venta de escritorio offline-first para ferreterías, con licenciamiento por cliente, backups y auditoría | .NET 9 · React 19 · Electron · SQLite |
